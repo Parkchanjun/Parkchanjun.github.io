@@ -27,8 +27,10 @@ Please see my <a href="./Curriculum_Vitae_Chanjunpark__New_.pdf">CV</a> or <a hr
 
 Year | Headline | Press
 :-----:|-------|-------
-2026.11 | [“학부생의 반란, 세계 무대를 접수하다”… 숭실대 자연어처리연구실, EACL 2027 논문 8편 쾌거](https://www.dailysmart.co.kr/news/articleView.html?idxno=132760) | 스마트경제 외 다수
+2026.11 | [[2027 정시/숭실대학교] AI 중심대학으로 교육 혁신 선도… 130년 역사 위에 미래를 더하다](https://news.unn.net/news/articleView.html?idxno=601706) | 한국대학신문
+2026.11 | [“학부생의 반란, 세계 무대를 접수하다”… 숭실대 자연어처리연구실, EACL 2027 논문 8편 쾌거](https://lifenlearning.chosun.com/pan/site/data/html_dir/2026/11/18/2026111802355.html) | 조선일보 외 다수
 2026.11 | [제주대, AI 답변 선택기술 평가법 제시](https://www.samdailbo.com/news/articleView.html?idxno=272379) | 삼다일보
+2026.10 | [숭실대 박찬준 교수팀, AACL-IJCNLP 2026 논문 4편 채택](https://www.joongang.co.kr/article/25468138) | 중앙일보 외 다수
 2026.10 | [“호텔방 샴페인 든 女 조심하라”…오픈AI 직원들에 ‘미인계 경고’ 왜](https://www.joongang.co.kr/article/25470369) | 중앙일보
 2026.10 | [‘AI 때’ 안묻은 자료 노린다…AI의 ‘헌책 헌팅’ 까닭](https://www.joongang.co.kr/article/25468813) | 중앙일보
 2026.09 | [기업과 함께 인재 키우고, 금융·의료도 진출… 'AI 네이티브 대학'으로](https://www.chosun.com/special/special_section/2026/09/29/37ZG4YPTYBFBXKHQBJXF2HQSUE/) | 중앙일보
